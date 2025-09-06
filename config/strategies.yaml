@@ -1,0 +1,39 @@
+# config/strategies.yaml
+account:
+  env_keys: true          # read ALPACA_API_KEY_ID / ALPACA_API_SECRET_KEY from env
+  base_url: https://paper-api.alpaca.markets
+
+risk:
+  risk_per_trade: 100.0   # dollars risked per trade (used with ATR for position size)
+  max_trades_per_day: 4
+  daily_stop_R: -2.0      # stop trading for the DAY at -2R realized
+
+session:
+  timezone: America/New_York
+  start: "10:00"          # ignore open chop (use your backtest window)
+  end: "15:30"
+
+engine:
+  pullback_to_fast_pct: 0.004     # 0.4% near EMA_fast
+  ema_fast: 20
+  ema_slow: 50
+  atr_window: 14
+  atr_stop_mult: 1.0              # initial stop = 1.0 * ATR
+  vol_pop_mult: 1.2               # vol spike vs 20-bar avg
+  require_prev_bar_break: true
+  use_partial_at_1R: true
+  move_to_breakeven_at_1R: true
+  use_trailing_after_1R: true
+  trail_mult: 1.0                 # 1*ATR after 1R
+
+# What to trade:
+strategies:
+  - symbol: AMD
+    interval: "15Min"
+    tp_mult: 3.0
+  - symbol: META
+    interval: "15Min"
+    tp_mult: 3.0
+  - symbol: AMD
+    interval: "30Min"
+    tp_mult: 2.0

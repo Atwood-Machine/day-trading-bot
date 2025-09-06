@@ -1,0 +1,5 @@
+symbol,interval,ema_fast,ema_slow,pullback_%,vol_pop_mult,risk_per_trade,atr_stop,tp_mult,return_%,sharpe,max_dd_%
+AMD,15m,20,50,0.4,1.2,100.0,1.0,2.0,9.63,0.41,-3.28
+META,15m,20,50,0.4,1.2,100.0,1.0,2.0,6.61,0.41,-2.18
+NVDA,15m,20,50,0.4,1.2,100.0,1.0,2.0,5.13,0.2,-7.12
+TSLA,15m,20,50,0.4,1.2,100.0,1.0,2.0,-0.37,-0.08,-2.17

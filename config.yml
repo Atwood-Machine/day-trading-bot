@@ -1,0 +1,16 @@
+alpaca:
+  mode: paper  # change to "live" when ready
+  paper_base_url: "https://paper-api.alpaca.markets"
+  live_base_url: "https://api.alpaca.markets"
+  paper_api_key: "PKPTUXZ4SYIRZASWS0D0"
+  paper_api_secret: "c4MPTMed9k5Cj7ib22PW55z2JRcgtz6KZIuAdtdt"
+  live_api_key: "YOUR_LIVE_KEY"
+  live_api_secret: "YOUR_LIVE_SECRET"
+
+trading:
+  symbol: "SPY"      # default symbol (ETF tracking S&P 500)
+  qty: 10            # shares per trade
+  max_daily_loss: -200  # auto stop if losses exceed this
+  rsi_period: 14
+  sma_fast: 20
+  sma_slow: 60
